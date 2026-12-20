@@ -47,7 +47,7 @@
     // Count the download toward the studio intro, including on a warm cache.
     const splashMinimum = new Promise(resolve => setTimeout(resolve, 1600));
   </script>
-  <script src="Build/Web.loader.js"></script>
+  <script src="Build/Web.loader.js?v=1.0.0"></script>
   <script>
     const canvas = document.querySelector('#game');
     const loading = document.querySelector('#loading');
@@ -73,13 +73,13 @@
     }
     if (typeof createUnityInstance !== 'function') failed('Game loader missing');
     else createUnityInstance(canvas, {
-      dataUrl: 'Build/Web.data.unityweb',
-      frameworkUrl: 'Build/Web.framework.js.unityweb',
-      codeUrl: 'Build/Web.wasm.unityweb',
+      dataUrl: 'Build/Web.data.unityweb?v=1.0.0',
+      frameworkUrl: 'Build/Web.framework.js.unityweb?v=1.0.0',
+      codeUrl: 'Build/Web.wasm.unityweb?v=1.0.0',
       streamingAssetsUrl: 'StreamingAssets',
       companyName: "DefaultCompany",
       productName: "Logan's Ladder",
-      productVersion: "0.2.1-dev",
+      productVersion: "1.0.0",
       devicePixelRatio: Math.min(2, window.devicePixelRatio || 1)
     }, value => progress.value = value)
       .then(showMenu)
